@@ -1,6 +1,6 @@
 #Adidas Scripts
 ###PHP (GIST) [d3stryr-3stripes.php](https://gist.github.com/thenikedestroyer/023964c50566ad0c5d70f8fc85217817) **Link injection added**
-  The original PHP script.  The only PHP version that will be maintained moving forward.  Currently on Revision 64.
+  The original PHP script.  The only PHP version that will be maintained moving forward.  Currently on Revision 67.
 ###PHP (GIST) [~~d3stryr-3stripes-atc-cs.php~~](https://gist.github.com/thenikedestroyer/591451babe7ad41c03db2f6d682f53ea)
   The helper file for the original PHP script that is no longer in use.
 ###PHP (GIST) [~~d3stryr-3stripes-dev.php~~](https://gist.github.com/thenikedestroyer/1e91359fa109b2483eaf765bab805cde) **Link injection added**
